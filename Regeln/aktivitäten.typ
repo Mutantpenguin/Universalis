@@ -26,7 +26,7 @@
           Das Modell bewegt sich entsprechend seiner GK.
           Die AP-Kosten sind 1#uni.symbols.activity.ap, falls das Modell steht, und 2#uni.symbols.activity.ap, falls es #uni.lnk("Liegende Modelle", alt: "liegt").
 
-          Die Bewegung darf niemals in Basekontakt mit einem gegnerischem Modell enden, es muss immer ein Abstand von mindestens 1" eingehalten werden.
+          Die Bewegung darf niemals in Basekontakt mit einem gegnerischen Modell enden, es muss immer ein Abstand von mindestens 1" eingehalten werden.
         ],
       ),
       (

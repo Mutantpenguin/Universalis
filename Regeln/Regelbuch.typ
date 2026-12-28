@@ -830,7 +830,7 @@ Für Bewegung und Linke/Rechte Seite berechnet sich der Wert jeweils automatisch
     align: left + top,
 
     [*Rumpf*],
-    [Wie bei Standard Modellen. Siehe #uni.lnk("Kritisch", alt: "Kritischer Zustand").],
+    [Wie bei Standard-Modellen. Siehe #uni.lnk("Kritisch", alt: "Kritischer Zustand").],
 
     [*Seite*],
     [NK und FK um 1 verringert für jede Seite im kritischen Zustand.],
@@ -1357,7 +1357,7 @@ Jedes Modell hat eine Bewegungsart welche vorgibt, wie es sich grundsätzlich be
 
     Ignoriert #uni.lnk("Passierbarkeit") von #uni.lnk("Geländestücke", alt: "Geländestücken").
 
-    Im Nahkampf wird das Modell als eine Stufe Größer behandelt. Siehe #uni.lnk("Größenprofil") und #uni.lnk("Größenunterschiede").
+    Im Nahkampf wird das Modell als eine Stufe größer behandelt. Siehe #uni.lnk("Größenprofil") und #uni.lnk("Größenunterschiede").
   ],
 
   image("Grafiken/Bewegung/stationär.svg", alt: "Stationär"),
@@ -1426,7 +1426,7 @@ Die vertikale Distanz wird dafür doppelt berechnet.
 Wenn sich ein Modell über eine Kante hinaus bewegt kann es sich fallenlassen anstatt herunterzuklettern.
 
 Bei einer Fallhöhe bis zur Höhe seines #uni.lnk("Größenprofil", alt: "Größenprofils") kann es dies einfach so machen.
-Bei grösserer Fallhöhe muss es zunächst einen erfolgreichen EH-Test ablegen, um sich herunterfallen zu lassen.
+Bei größerer Fallhöhe muss es zunächst einen erfolgreichen EH-Test ablegen, um sich herunterfallen zu lassen.
 
 Die durch Herunterfallen zurückgelegte Distanz kostet keine AP.
 
@@ -1449,14 +1449,14 @@ Der Schaden muss der folgenden Tabelle entnommen werden.
   table.header([*Fallhöhe*], [*Schaden*]),
 
   [
-    *bis einschliesslich*
+    *bis einschließlich*
     #linebreak()
     Größenprofil
   ],
   [kein Schaden],
 
   [
-    *bis einschliesslich doppeltem*
+    *bis einschließlich doppeltem*
     #linebreak()
     Größenprofil
   ],
