@@ -101,7 +101,7 @@
 + #block(
     breakable: false,
     [
-      Jeder Spieler erhält ein Maßband oder -stab mit Markierungen in Abständen von einem halben Zoll.
+      Ein Maßband oder -stab mit Markierungen in Abständen von einem halben Zoll.
 
       #align(
         center,
@@ -136,7 +136,8 @@
 + #block(
     breakable: false,
     [
-      Des weiteren werden Token für die folgenden Zustände benötigt:
+      Verschiedene Token um Zustände darzustellen.
+      Sie werden in ihren entsprechenden Abschnitten im Verlauf der Regeln erläutert.
 
       #uni.table_h(
         columns: (30%, 70%),
@@ -171,8 +172,6 @@
         uni.display_token(uni.token.verteidigung),
         uni.lnk("Aktionen/Verteidigung", alt: "Verteidigung"),
       )
-
-      Die einzelnen Zustände werden in ihren entsprechenden Abschnitten im Verlauf der Regeln erläutert.
     ],
   )
 
