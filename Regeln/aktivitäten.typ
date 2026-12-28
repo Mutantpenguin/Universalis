@@ -239,7 +239,7 @@
         content: [
           Aufklären bezieht sich immer auf ein konkretes getarntes gegnerisches Modell.
 
-          Um ein getarntes Modell aufzuklären, muss es sich im Wahrnehmungsbereich befinden und ein erfolgreicher WN-Wurf abgelegt werden, welcher um die Stufe der Tarnung erschwert ist.
+          Um ein getarntes Modell aufzuklären, muss es sich im Wahrnehmungsbereich befinden und ein erfolgreicher WN-Wurf abgelegt werden, der um die Stufe der Tarnung erschwert ist.
           Bei Erfolg wurde das getarnte Modell aufgeklärt.
 
           Pro zusätzlich eingesetztem AP kann der WN-Wurf um 1 erleichtert werden.
