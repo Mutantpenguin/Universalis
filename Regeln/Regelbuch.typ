@@ -792,7 +792,7 @@ Die maximale Menge an Trefferpunkten eines Modells liegt bei 20.
 
 Unter ihnen werden in der Regel Einheiten verstanden die eine Größe von 4 bis 6 Meter haben und deren Gewicht bei 1,5 Tonnen erst anfängt.
 
-Egal ob Mech, Riese oder Ungetüm: es handelt sich dabei um große und starke Kreaturen die Schaden austeilen und einstecken können als wären sie ein Panzer.
+Egal ob Mech, Riese oder Ungetüm: Es handelt sich dabei um große und starke Kreaturen die Schaden austeilen und einstecken können, als wären sie ein Panzer.
 
 == Geländeausnutzung
 
@@ -1263,7 +1263,7 @@ Sollte auch sie identisch sein entscheidet der Zufall wer gewinnt.
 
 Die gerade aufgedeckten Aktivierungskarten werden nun beiseite gelegt.
 
-Dies passiert solange, bis ein Spieler keine Aktivierungskarten mehr hat. Der andere Spieler aktiviert nun etwaige weitere Modelle in beliebiger Reihenfolge.
+Dies passiert so lange, bis ein Spieler keine Aktivierungskarten mehr hat. Der andere Spieler aktiviert nun etwaige weitere Modelle in beliebiger Reihenfolge.
 
 === Initiativephasen
 <Initiativephasen>
@@ -1758,7 +1758,7 @@ Rüstungsprofile werden immer mit ihrem Schutz, der Schadensreduktion und eventu
 Ein Schadens- oder Rüstungsprofil kann über Effekte verfügen.
 
 Beim Verletzungswurf und Rüstungswurf werden alle zutreffenden Effekte des Schadensprofils und Rüstungsprofils angewendet.
-Ein im Rüstungsprofil enthaltener Effekt neutralisiert dabei einen eventuell im Schadensprofil vorkommenden Effekt, so dass dieser nicht zur Anwendung kommt.
+Ein im Rüstungsprofil enthaltener Effekt neutralisiert dabei einen eventuell im Schadensprofil vorkommenden Effekt, sodass dieser nicht zur Anwendung kommt.
 
 #uni.example([
   Ein Modell wird mit einer Pistole mit dem Effekt „Explosiv“ beschossen.
@@ -2555,7 +2555,7 @@ Sie wird am Modell mit dem Tarnungs-Token dargestellt:
   table.header([*Typ*], [*Voraussetzung*]),
 
   [passiv],
-  [Die Tarnung kann nur aktiviert werden, wenn sich das Modell in Basekontakt mit einem #uni.lnk("Geländestücke", alt: "Geländestück") (welches mindestens über die gleichen Ausmaße wie das #uni.lnk("Größenprofil") des Modell verfügt) befindet.],
+  [Die Tarnung kann nur aktiviert werden, wenn sich das Modell in Basekontakt mit einem #uni.lnk("Geländestücke", alt: "Geländestück") (welches mindestens über die gleichen Ausmaße wie das #uni.lnk("Größenprofil") des Modells verfügt) befindet.],
 
   [aktiv],
   [Aktiv getarnte Modelle können ihre Tarnung überall aktivieren, losgelöst davon, ob sie sich an einem #uni.lnk("Geländestücke", alt: "Geländestück") befinden oder nicht.],
