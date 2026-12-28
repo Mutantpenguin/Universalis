@@ -24,7 +24,7 @@
         points: [1|2],
         content: [
           Das Modell bewegt sich entsprechend seiner GK.
-          Die AP-Kosten sind 1#uni.symbols.activity.ap falls das Modell steht und 2#uni.symbols.activity.ap falls es #uni.lnk("Liegende Modelle", alt: "liegt").
+          Die AP-Kosten sind 1#uni.symbols.activity.ap, falls das Modell steht, und 2#uni.symbols.activity.ap, falls es #uni.lnk("Liegende Modelle", alt: "liegt").
 
           Die Bewegung darf niemals in Basekontakt mit einem gegnerischem Modell enden, es muss immer ein Abstand von mindestens 1" eingehalten werden.
         ],
@@ -55,7 +55,7 @@
         content: [
           Die Angriffsbewegung funktioniert wie eine ganz normale Bewegung, ihre Kosten entsprechen aber der Waffenklasse der zu verwendenden Nahkampfwaffe. Die eigentliche Bewegung ist somit kostenlos.
 
-          Wenn sie in einem Basekontakt mit einem gegnerischen Modell endet wird sie automatisch zu einem #uni.lnk("Aktionen/Angriff", alt: "Angriff").
+          Wenn sie in einem Basekontakt mit einem gegnerischen Modell endet, wird sie automatisch zu einem #uni.lnk("Aktionen/Angriff", alt: "Angriff").
         ],
         condition: [
           Das Modell darf nicht #uni.lnk("Liegende Modelle", alt: "liegen").
@@ -66,9 +66,9 @@
         points: [2],
         content: [
           Mit dieser Aktion kann sich ein Modell aus einem #uni.lnk("Nahkampf") lösen, muss vorher aber den Test für eine #uni.lnk("Unmittelbare Bedrohung", alt: "unmittelbare Bedrohung") durchführen.
-          Wenn er misslingt passiert nichts und es werden keine AP ausgegeben.
+          Wenn er misslingt, passiert nichts und es werden keine AP ausgegeben.
 
-          Wenn er gelingt bewegt es sich wie bei einer normalen Bewegung.
+          Wenn er gelingt, bewegt es sich wie bei einer normalen Bewegung.
         ],
         condition: [
           - Das Modell muss sich im Nahkampf befinden.
@@ -202,7 +202,7 @@
             uni.display_token(uni.token.verteidigung),
           )
 
-          Wenn es in einen Nahkampf verwickelt wird bekommt der Angreifer keinen eventuellen #uni.lnk("Bonus für den Angreifer", alt: "Bonus") für eine #uni.lnk("Aktionen/Angriffsbewegung", alt: "Angriffsbewegung").
+          Wenn es in einen Nahkampf verwickelt wird, bekommt der Angreifer keinen eventuellen #uni.lnk("Bonus für den Angreifer", alt: "Bonus") für eine #uni.lnk("Aktionen/Angriffsbewegung", alt: "Angriffsbewegung").
           Das Modell verliert danach automatisch seine Verteidigung.
 
           Falls das Modell das Ziel einer erfolgreichen Aktion oder Reaktion eines gegnerischen Modells wird, muss es einen EH-Test ablegen.
@@ -239,7 +239,7 @@
         content: [
           Aufklären bezieht sich immer auf ein konkretes getarntes gegnerisches Modell.
 
-          Um ein getarntes Modell aufzuklären muss es sich im Wahrnehmungsbereich befinden und ein erfolgreicher WN-Wurf abgelegt werden, welcher um die Stufe der Tarnung erschwert ist.
+          Um ein getarntes Modell aufzuklären, muss es sich im Wahrnehmungsbereich befinden und ein erfolgreicher WN-Wurf abgelegt werden, welcher um die Stufe der Tarnung erschwert ist.
           Bei Erfolg wurde das getarnte Modell aufgeklärt.
 
           Pro zusätzlich eingesetztem AP kann der WN-Wurf um 1 erleichtert werden.
@@ -292,7 +292,7 @@
         name: [Kraft blockieren],
         points: [3],
         content: [
-          Das Modell versucht eine Kraft zu #uni.lnk("Kraft blockieren", alt: "blockieren") während ein gegnerisches Modell sie ausspielt.
+          Das Modell versucht eine Kraft zu #uni.lnk("Kraft blockieren", alt: "blockieren"), während ein gegnerisches Modell sie ausspielt.
         ],
         condition: [
           Kann durchgeführt werden, sobald ein gegnerisches Modell eine Kraft fokussiert.
@@ -307,7 +307,7 @@
         name: [Gegenangriff],
         points: [WK],
         content: [
-          Das Modell führt mit dem Modell auf welches reagiert wurde einen Nahkampf durch, und gilt als der Angreifer.
+          Das Modell führt mit dem Modell, auf welches reagiert wurde, einen Nahkampf durch und gilt als der Angreifer.
         ],
         condition: [
           Kann nur unmittelbar nach einem Nahkampf durch den Verteidiger durchgeführt werden.
@@ -317,7 +317,7 @@
         name: [Gelegenheitsangriff],
         points: [WK],
         content: [
-          Das Modell führt mit dem sich aus dem Nahkampf lösenden Modell einen Nahkampf durch, und gilt als der Angreifer.
+          Das Modell führt mit dem sich aus dem Nahkampf lösenden Modell einen Nahkampf durch und gilt als der Angreifer.
           Das sich lösende Modell kämpft mit NK von 0.
         ],
         condition: [
