@@ -61,11 +61,11 @@
   *Universalis* versucht in keinster Weise ein Turniersystem zu sein oder perfekt ausbalancierte Spiele zu bieten.
   Ihr sollt stattdessen eine spannende Geschichte erleben mit all ihren Hochs und Tiefs, egal wie sie konkret ausgeht.
 
-  Eine der grundlegenden Ideen hinter *Universalis* ist es, beliebige Modelle einzusetzen um interessante Gruppen aufzustellen, ohne in irgendeiner Art und Weise eingeschränkt zu werden.
+  Eine der grundlegenden Ideen hinter *Universalis* ist es, beliebige Modelle einzusetzen, um interessante Gruppen aufzustellen, ohne in irgendeiner Art und Weise eingeschränkt zu werden.
   WYSIWYG ist zwar eine tolle Sache und empfohlen, aber in keinster Weise vorgeschrieben.
-  Niemand darf erwarten, dass man seine existieren Modelle (in die man viel Arbeit gesteckt hat) nur wegen eines neuen Spiels ersetzt oder umbaut.
+  Niemand darf erwarten, dass man seine bestehenden Modelle (in die man viel Arbeit gesteckt hat) nur wegen eines neuen Spiels ersetzt oder umbaut.
 
-  Damit alle Spaß haben, sollten Modelle halbwegs realistisch ausgerüstet werden und nicht mit beliebig vielen Nahkampfwaffen, Fernkampfwaffen und Ausrüstungsgegenständen überhäuft werden um auf jede Situation eine Antwort zu haben.
+  Damit alle Spaß haben, sollten Modelle halbwegs realistisch ausgerüstet werden und nicht mit beliebig vielen Nahkampfwaffen, Fernkampfwaffen und Ausrüstungsgegenständen überhäuft werden, um auf jede Situation eine Antwort zu haben.
   Weniger ist oft mehr.
 
   Am Ende sollte jederzeit der gesunde Menschenverstand mitspielen und der Spaß am kontinuierlichen Spiel im Vordergrund stehen.
@@ -90,18 +90,18 @@
 
 + Ein #uni.lnk("Universum").
 
-+ Ein Tisch mit einer Fläche von mindestens 36" x 36" welche für das eigentliche Spielfeld benötigt wird.
++ Ein Tisch mit einer Fläche von mindestens 36" x 36", welche für das eigentliche Spielfeld benötigt wird.
 
-  Mehr wird jedoch dringend empfohlen um ausreichend Platz für die Regeln, Karten, Würfel und anderes Spielzubehör zu haben.
+  Mehr wird jedoch dringend empfohlen, um ausreichend Platz für die Regeln, Karten, Würfel und anderes Spielzubehör zu haben.
 
   #image("Grafiken/Abbildungen/spielfeld.svg", alt: "Spielfeld")
 
-+ Ausreichend #uni.lnk("Geländestücke") um die Fläche gut zu füllen.
++ Ausreichend #uni.lnk("Geländestücke"), um die Fläche gut zu füllen.
 
 + #block(
     breakable: false,
     [
-      Jeder Spieler erhält ein Maßband oder -stab mit Markierungen in Abständen von einem halben Zoll.
+      Ein Maßband oder -stab mit Markierungen in Abständen von einem halben Zoll.
 
       #align(
         center,
@@ -136,7 +136,8 @@
 + #block(
     breakable: false,
     [
-      Des weiteren werden Token für die folgenden Zustände benötigt:
+      Verschiedene Token um Zustände darzustellen.
+      Sie werden in ihren entsprechenden Abschnitten im Verlauf der Regeln erläutert.
 
       #uni.table_h(
         columns: (30%, 70%),
@@ -171,8 +172,6 @@
         uni.display_token(uni.token.verteidigung),
         uni.lnk("Aktionen/Verteidigung", alt: "Verteidigung"),
       )
-
-      Die einzelnen Zustände werden in ihren entsprechenden Abschnitten im Verlauf der Regeln erläutert.
     ],
   )
 
@@ -186,21 +185,21 @@ Ein Universum ist eine Sammlung von Fraktionen, Modellen, Waffen, Rüstungen, Au
 
 Es muss nicht unbedingt ein großes oder komplettes Universum sein, aber ein bisschen sollte schon existieren.
 
-Dabei ist es völlig egal ob es sich um ein bereits existierendes Universum handelt oder ob Ihr Euer eigenes Universum erschafft.
+Dabei ist es völlig egal, ob es sich um ein bereits existierendes Universum handelt oder ob Ihr Euer eigenes Universum erschafft.
 
 == Gruppen
 <Gruppen>
 
-Alle an einem Spiel beteililgten Gruppen müssen aus demselben Universum stammen.
+Alle an einem Spiel beteiligten Gruppen müssen aus demselben Universum stammen.
 Sofern Ihr nichts anderes vereinbart habt, sollten sie ungefähr gleich stark sein.
 
-Jeder Spieler kontrolliert seine eigene Gruppe, die aus mindestens  2 #uni.lnk("Modelle", alt: "Modellen") bestehen und genau 1 #uni.lnk("Anführer") beinhalten muss.
+Jeder Spieler kontrolliert seine eigene Gruppe, die aus mindestens 2 #uni.lnk("Modelle", alt: "Modellen") bestehen und genau 1 #uni.lnk("Anführer") beinhalten muss.
 
 === Anführer
 <Anführer>
 
 Genau ein Modell jeder Gruppe muss ihr Anführer sein.
-Er wird unter anderem dafür benötigt die #uni.lnk("Aufstellen-der-Modelle", alt: "Aufstellungsreihenfolge") zu bestimmen.
+Er wird unter anderem dafür benötigt, die #uni.lnk("Aufstellen-der-Modelle", alt: "Aufstellungsreihenfolge") zu bestimmen.
 
 == Karten
 
@@ -216,7 +215,7 @@ Die Aktivierungskarte zu jedem Modell wird zur Bestimmung der #uni.lnk("Aktivier
   image("Grafiken/Abbildungen/aktivierungskarte.svg", alt: "Aufbau Aktivierungskarte"),
 )
 
-Um nicht die Einheitenkarte zu Rate ziehen zu müssen wird auf ihr auch die AGI des Modells angezeigt.
+Um nicht die Einheitenkarte zu Rate ziehen zu müssen, wird auf ihr auch die AGI des Modells angezeigt.
 
 === Einheitenkarte
 <Einheitenkarte>
@@ -225,8 +224,8 @@ Um nicht die Einheitenkarte zu Rate ziehen zu müssen wird auf ihr auch die AGI 
 Die Einheitenkarte ist ein zentraler Bestandteil des Spiels und beinhaltet alle spielrelevanten Werte eines Modells.
 Auf der Rückseite beinhaltet sie außerdem eventuelle Sonderregeln der verwendeten #uni.lnk("Waffen"), #uni.lnk("Rüstungen"), #uni.lnk("Ausrüstung") und #uni.lnk("Eigenschaften").
 
-Es bietet sich an die Einheitenkarten in Klarsichthüllen unterzubringen.
-So ist gewährleistet, dass sie nicht kaputt gehen und während des Spiels können Notizen mit einem abwischbaren Stift darauf vorgenommen werden.
+Es bietet sich an, die Einheitenkarten in Klarsichthüllen unterzubringen.
+So ist gewährleistet, dass sie nicht kaputt gehen und während des Spiels Notizen mit einem abwischbaren Stift darauf vorgenommen werden können.
 
 #block(
   breakable: false,
@@ -306,7 +305,7 @@ So ist gewährleistet, dass sie nicht kaputt gehen und während des Spiels könn
 
 Es werden nur W12 verwendet.
 
-Vom Tisch gefallene Würfel zählen nicht, und müssen erneut gewürfelt werden.
+Vom Tisch gefallene Würfel zählen nicht und müssen erneut gewürfelt werden.
 
 Grundsätzlich werden die folgenden beiden Arten von Würfen unterschieden:
 
@@ -317,7 +316,7 @@ Grundsätzlich werden die folgenden beiden Arten von Würfen unterschieden:
 Attributswürfe werden in der Form [Attributskürzel]-Wurf angegeben.
 So wird bspw. für einen Attributswurf auf Konstitution nur „KO-Wurf“ geschrieben.
 
-Es wird immer der aktuelle Attributswert genommen der auch gegebenenfalls durch Effekte im Spiel modifiziert wurde.
+Es wird immer der aktuelle Attributswert genommen, der auch gegebenenfalls durch Effekte im Spiel modifiziert wurde.
 Abhängig von verschiedenen Eigenschaften, Boni und bestimmten Regeln kann der zu erreichende Wert je nach Situation noch zusätzlich variieren.
 
 Sollte ein zu erreichender Wert kleiner/gleich 0 sein, entfällt der Wurf und gilt als Misserfolg.
@@ -342,8 +341,8 @@ Das Modell mit dem höheren Ergebnis gewinnt den Wurf.
 
 Modelle verfügen über Aktionspunkte (abgekürzt als AP), die in verschiedenen Phasen des Spiels für #uni.lnk("Aktionen und Reaktionen") ausgegeben werden können.
 
-Neben jedes Modell muss ein weißer W6 gelegt werden der die aktuell noch verfügbaren Aktionspunkte anzeigt.
-Er wird gegen einen roten W6 ausgetauscht wenn das Modell in den #uni.lnk("Kritisch", alt: "kritischen Zustand") verfällt.
+Neben jedes Modell muss ein weißer W6 gelegt werden, der die aktuell noch verfügbaren Aktionspunkte anzeigt.
+Er wird gegen einen roten W6 ausgetauscht, wenn das Modell in den #uni.lnk("Kritisch", alt: "kritischen Zustand") verfällt.
 
 Alle Modelle haben pro Runde 6 AP.
 Die einzige Ausnahme sind #uni.lnk("Begleiter") mit nur 2 AP.
@@ -355,7 +354,7 @@ Die einzige Ausnahme sind #uni.lnk("Begleiter") mit nur 2 AP.
 
 Aktionen und Reaktionen beschreiben die Tätigkeiten, die von Modellen ausgeführt werden können.
 
-Sie dürfen von jedem Modell durchgeführt werden sofern die nötigen Voraussetzungen erfüllt sind wie bspw. das Vorhandensein von „Händen“ um eine Waffe abzufeuern und so weiter.
+Sie dürfen von jedem Modell durchgeführt werden, sofern die nötigen Voraussetzungen erfüllt sind, wie bspw. das Vorhandensein von „Händen“, um eine Waffe abzufeuern und so weiter.
 Hier ist der gesunde Menschenverstand gefragt.
 
 Ein Modell kann in jeder Runde nur so lange Aktionen und Reaktionen ausführen bis seine Aktionspunkte verbraucht sind.
@@ -382,7 +381,7 @@ Sie sind an folgendem Symbol zu erkennen:
 Wenn eine Reaktion durchgeführt werden soll, kann dies nur als Antwort auf eine Aktion eines anderen Modells in dessen Initiativephase geschehen.
 
 Um eine Reaktion durchzuführen muss ein Modell über Aktionspunkte verfügen.
-Dies ist unabhängig davon, ob das Modell in dieser Runde bereits eine Initiativephase hatte, oder diese noch stattfindet.
+Dies ist unabhängig davon, ob das Modell in dieser Runde bereits eine Initiativephase hatte oder diese noch stattfindet.
 Um auf Aktionen zu reagieren, die nach der Initiativephase der aktuellen Runde stattfinden, müssen also Aktionspunkte aufbewahrt werden.
 
 Sie sind an folgendem Symbol zu erkennen:
@@ -454,7 +453,7 @@ Es ist somit egal wohin ein Modell ausgerichtet ist.
 <Sichtlinie>
 #index[Sichtlinie]
 
-Die Sichtlinie zu einem #uni.lnk("Modelle", alt: "Modell"), #uni.lnk("Geländestücke", alt: "Geländestück") oder #uni.lnk("Objekte", alt: "Objekt") ist gegeben, wenn es möglich ist eine gerade und nicht unterbrochene Linie zu ihm zu ziehen.
+Die Sichtlinie zu einem #uni.lnk("Modelle", alt: "Modell"), #uni.lnk("Geländestücke", alt: "Geländestück") oder #uni.lnk("Objekte", alt: "Objekt") ist gegeben, wenn es möglich ist, eine gerade und nicht unterbrochene Linie zu ihm zu ziehen.
 Bei Modellen bedeutet dies, dass die Linie ihr #uni.lnk("Größenprofil") trifft.
 
 #uni.illustration(
@@ -470,7 +469,7 @@ Befreundete Modelle behindern sie nicht.
 <Tragkraft>
 #index[Tragkraft]
 
-Jedes Modell kann nur eine gewisse Menge an Ausrüstung tragen, ohne, dass davon AGI und GK negativ beeinflusst werden.
+Jedes Modell kann nur eine gewisse Menge an Ausrüstung tragen, ohne dass davon AGI und GK negativ beeinflusst werden.
 
 Für verschiedene Modelltypen wird die in Kilogramm angegebene Tragkraft dabei unterschiedlich berechnet.
 
@@ -493,7 +492,7 @@ Für verschiedene Modelltypen wird die in Kilogramm angegebene Tragkraft dabei u
 )
 
 Bis zu diesem Wert erleidet das Modell keine negativen Auswirkungen.
-Wird er jedoch überschritten werden AGI und GK jeweils um 1 verringert.
+Wird er jedoch überschritten, werden AGI und GK jeweils um 1 verringert.
 Wird er um das doppelte überschritten, werden beide um jeweils 2 verringert usw.
 
 Auf der #uni.lnk("Einheitenkarte") ist dies bei den Attributen bereits eingerechnet.
@@ -524,11 +523,11 @@ Auf der #uni.lnk("Einheitenkarte") wird der Gefahrenbereich mit diesem Symbol an
 <Unmittelbare-Bedrohung>
 #index[Unmittelbare Bedrohung]
 
-Ein gegnerisches Modell, welches sich zum Beginn der eigenen Initiativephase innerhalb des Gefahrenbereichs am nächsten zum eigenen Modell aufhält, wird _Unmittelbare Bedrohung_ genannt.
+Ein gegnerisches Modell, das sich zum Beginn der eigenen Initiativephase innerhalb des Gefahrenbereichs am nächsten zum eigenen Modell befindet, wird _Unmittelbare Bedrohung_ genannt.
 Sollten sich gegnerische Modelle im Basekontakt befinden sind sie, losgelöst von dem Radius des Gefahrenbereichs, automatisch unmittelbare Bedrohungen.
 
 Möchte das Modell eine unmittelbare Bedrohung ignorieren, muss es dafür einen erfolgreichen EH-Test durchführen.
-Misslingt dieser Test muss ein Angriff gegen die unmittelbare Bedrohung erfolgen, egal ob per #uni.lnk("Nahkampf"), #uni.lnk("Fernkampf"), #uni.lnk("Ausrüstung"), #uni.lnk("Eigenschaften") oder #uni.lnk("Disziplinen-und-Kräfte", alt: "Kräften").
+Misslingt dieser Test, muss ein Angriff gegen die unmittelbare Bedrohung erfolgen, egal ob per #uni.lnk("Nahkampf"), #uni.lnk("Fernkampf"), #uni.lnk("Ausrüstung"), #uni.lnk("Eigenschaften") oder #uni.lnk("Disziplinen-und-Kräfte", alt: "Kräften").
 
 Pro Initiativephase ist nur maximal 1 Versuch erlaubt und notwendig.
 
@@ -536,7 +535,7 @@ Pro Initiativephase ist nur maximal 1 Versuch erlaubt und notwendig.
 <Wahrnehmungsbereich>
 #index[Wahrnehmungsbereich]
 
-Der Wahrnehmungsbereich umfasst alles um ein Modell in #uni.lnk("Sichtlinie") in einem Radius der folgendermaßen berechnet wird:
+Der Wahrnehmungsbereich umfasst alles um ein Modell in #uni.lnk("Sichtlinie") in einem Radius, der folgendermaßen berechnet wird:
 
 $ "Radius in Zoll" = "WN" * 2 $
 
@@ -570,7 +569,7 @@ Die Entfernungen zwischen Modellen werden von den Rändern der Bases gemessen.
 = Modelle
 <Modelle>
 
-Alle im Spiel vorhandenen Einheiten die auch über eine #uni.lnk("Einheitenkarte") verfügen benötigen ein Modell, welches sie auf dem Spielfeld repräsentiert.
+Alle im Spiel vorhandenen Einheiten, die auch über eine #uni.lnk("Einheitenkarte") verfügen, benötigen ein Modell, das sie auf dem Spielfeld repräsentiert.
 
 == Profile
 <Profile>
@@ -673,7 +672,7 @@ Das Größenprofil eines Modells ist somit also abstrakt und entspricht nicht de
   caption: "Die grauen Zylinder veranschaulichen die Größenprofile",
 )
 
-Dies bringt den Vorteil, dass es nun egal ist welche Modelle verwendet werden da überstehende Waffen, Gliedmassen etc. für bspw. #uni.lnk("Sichtlinie", alt: "Sichtlinien") keine Rolle mehr spielen.
+Dies bringt den Vorteil, dass es nun egal ist, welche Modelle verwendet werden, da überstehende Waffen, Gliedmassen etc. für bspw. #uni.lnk("Sichtlinie", alt: "Sichtlinien") keine Rolle mehr spielen.
 
 == Attribute
 <Attribute>
@@ -791,9 +790,9 @@ Die maximale Menge an Trefferpunkten eines Modells liegt bei 20.
 <Kolosse>
 #index[Kolosse]
 
-Unter ihnen werden in der Regel Einheiten verstanden die eine Größe von 4 bis 6 Meter haben und deren Gewicht bei 1,5 Tonnen erst anfängt.
+Unter ihnen werden in der Regel Einheiten verstanden, die eine Größe von 4 bis 6 Metern haben und deren Gewicht bei 1,5 Tonnen anfängt.
 
-Egal ob Mech, Riese oder Ungetüm: es handelt sich dabei um große und starke Kreaturen die Schaden austeilen und einstecken können als wären sie ein Panzer.
+Egal ob Mech, Riese oder Ungetüm: Es handelt sich dabei um große und starke Kreaturen, die Schaden austeilen und einstecken können, als wären sie ein Panzer.
 
 == Geländeausnutzung
 
@@ -816,7 +815,7 @@ Es können auch Trefferzonen getroffen werden, die nicht direkt sichtbar sind.
   caption: "Trefferzonen Kolosse",
 )
 
-Jede Trefferzone verfügt über eine eigene Anzahl an Trefferpunkten und Auswirkungen wenn diese in den kritischen Zustand oder auf 0 sinken.
+Jede Trefferzone verfügt über eine eigene Anzahl an Trefferpunkten und Auswirkungen, wenn diese in den kritischen Zustand oder auf 0 sinken.
 
 Trefferpunkte werden nur für den Rumpf festgelegt.
 Für Bewegung und Linke/Rechte Seite berechnet sich der Wert jeweils automatisch mit 2/3 des Rumpfes (aufgerundet).
@@ -831,7 +830,7 @@ Für Bewegung und Linke/Rechte Seite berechnet sich der Wert jeweils automatisch
     align: left + top,
 
     [*Rumpf*],
-    [Wie bei Standard Modellen. Siehe #uni.lnk("Kritisch", alt: "Kritischer Zustand").],
+    [Wie bei Standard-Modellen. Siehe #uni.lnk("Kritisch", alt: "Kritischer Zustand").],
 
     [*Seite*],
     [NK und FK um 1 verringert für jede Seite im kritischen Zustand.],
@@ -899,7 +898,7 @@ Sie haben keine eigene Initiativephase.
 #index[Operatoren]
 #index("Begleiter", "Operatoren")
 
-Unter Operatoren versteht man alle Modelle denen ein Begleiter zugeordnet werden kann.
+Unter Operatoren versteht man alle Modelle, denen ein Begleiter zugeordnet werden kann.
 Dabei entscheiden die Ausrüstung und Eigenschaften eines Modells, ob und wie viele Begleiter ihm zugeordnet werden können.
 
 Seine ihm zugeordneten Begleiter werden gleichzeitig mit ihm in seiner Initiativephase aktiv.
@@ -945,19 +944,19 @@ Sie können jedoch nach oben oder unten modifiziert werden.
 
 Da sie über keine EH verfügen haben sie auch keinen eigenen #uni.lnk("Gefahrenbereich").
 Daraus ergibt sich, dass eine #uni.lnk("Unmittelbare Bedrohung", alt: "unmittelbare Bedrohung") für sie nicht existiert.
-Sie müssen aber, wenn möglich, aktiv werden um gegen eine unmittelbare Bedrohung ihres Operators aktiv zu werden.
+Sie müssen aber, wenn möglich, aktiv werden, um gegen eine unmittelbare Bedrohung ihres Operators aktiv zu werden.
 
 == Schock
 #index("Begleiter", "Schock")
 
 #uni.lnk("Schock", alt: "Schocks") funktionieren grundsätzlich wie bei allen anderen Modellen.
 
-Die einzige Besonderheit besteht darin, dass der Operator zum Beginn einer Runde seine eigenen AP ausgeben kann um eventuelle Schock-Token von seinen ihm zugeordneten Begleitern zu entfernen.
+Die einzige Besonderheit besteht darin, dass der Operator zum Beginn einer Runde seine eigenen AP ausgeben kann, um eventuelle Schock-Token von seinen ihm zugeordneten Begleitern zu entfernen.
 
 == Eliminierung
 #index("Begleiter", "Eliminierung")
 
-Sobald ein Begleiter #uni.lnk("Eliminiert", alt: "eliminiert") wurde, kommt es zu einer Rückkopplung auf den Operator, welche ihm Schaden zufügen kann.
+Sobald ein Begleiter #uni.lnk("Eliminiert", alt: "eliminiert") wurde, kommt es zu einer Rückkopplung auf den Operator, die ihm Schaden zufügen kann.
 
 Der Operator muss einen EH-Test ablegen.
 Misslingt dieser, verliert er automatisch Trefferpunkte in Höhe der halben (abgerundeten) KO des Begleiters.
@@ -988,7 +987,7 @@ Jede Spielmechanik die über Eigenschaften hinaus geht sollte als #uni.lnk("Disz
 Eigenschaften können über eine Stufe verfügen.
 Wie sie zu behandeln ist, muss dem Regeltext der Eigenschaft entnommen werden.
 
-Ein Modell welches eine Eigenschaft in mehreren Stufen besitzt profitiert nur von der höchsten Stufe.
+Ein Modell, das eine Eigenschaft in mehreren Stufen besitzt, profitiert nur von der höchsten Stufe.
 
 #uni.example([
   Ein normaler Mensch erlernt die Eigenschaft „Bewährter Fernkämpfer II“.
@@ -1000,7 +999,7 @@ Ein Modell welches eine Eigenschaft in mehreren Stufen besitzt profitiert nur vo
 <Eigenschaften-AP-Kosten>
 #index("Eigenschaften", "AP-Kosten")
 
-Wenn eine Eigenschaft AP-Kosten hat, muss die Aktion _Eigenschaft anwenden_ ausgeführt werden um sie zu benutzen. Ansonsten ist keine Aktion für die Anwendung notwendig.
+Wenn eine Eigenschaft AP-Kosten hat, muss die Aktion _Eigenschaft anwenden_ ausgeführt werden, um sie zu benutzen. Ansonsten ist keine Aktion für die Anwendung notwendig.
 
 == Ausrüstung
 <Ausrüstung>
@@ -1017,7 +1016,7 @@ Jedes Modell kann Ausrüstung besitzen die nicht in die Kategorien Waffe oder R�
 === AP-Kosten
 #index("Ausrüstung", "AP-Kosten")
 
-Wenn Ausrüstung AP-Kosten hat, muss die Aktion _Ausrüstung verwenden_ ausgeführt werden um sie zu benutzen. Ansonsten ist keine Aktion für die Verwendung notwendig.
+Wenn Ausrüstung AP-Kosten hat, muss die Aktion _Ausrüstung verwenden_ ausgeführt werden, um sie zu benutzen. Ansonsten ist keine Aktion für die Verwendung notwendig.
 
 === Unhandliche Ausrüstung
 <Ausrüstung-Unhandlich>
@@ -1033,7 +1032,7 @@ Auf der #uni.lnk("Einheitenkarte") wird dies mit einer Raute rechts neben der Be
 #index[Waffen]
 #index("Ausstattung", "Waffen")
 
-Als Waffe wird alles verstanden mit dem ein Modell Schaden austeilt, egal ob es von dem Modell getragen wird, als natürliche Waffe einfach zu ihm gehört oder wie eine Kanone an einem Fahrzeug ein fester Bestandteil davon ist.
+Als Waffe wird alles verstanden, mit dem ein Modell Schaden austeilt, egal ob es von dem Modell getragen wird, als natürliche Waffe einfach zu ihm gehört oder wie eine Kanone an einem Fahrzeug ein fester Bestandteil davon ist.
 
 Waffen verfügen über ein #uni.lnk("Schadensprofil").
 
@@ -1064,7 +1063,7 @@ Sie verfügen über kein Reichweitenband, da sie nur in direktem Basekontakt ein
 
 === Wurfwaffen
 
-Die Länge der Reichweitenbänder entspricht der KO des werfendes Modells.
+Die Länge der Reichweitenbänder entspricht der KO des werfenden Modells.
 
 #uni.example([
   Für einen Menschen mit KO von 5:
@@ -1102,7 +1101,7 @@ Waffen die nachladen müssen besitzen das folgende Symbol.
   image("Grafiken/Waffe/nachladen.svg", alt: "Nachladen"),
 )
 
-Nach jedem Einsatz bekommt der Träger einen Nachlade-Token und die Waffe kann erst wieder verwendet werden wenn für sie die Aktion #uni.lnk("Aktionen/Nachladen", alt: "Nachladen") durchgeführt wurde:
+Nach jedem Einsatz bekommt der Träger einen Nachlade-Token, und die Waffe kann erst wieder verwendet werden, wenn für sie die Aktion #uni.lnk("Aktionen/Nachladen", alt: "Nachladen") durchgeführt wurde:
 
 #align(
   center,
@@ -1114,7 +1113,7 @@ Nach jedem Einsatz bekommt der Träger einen Nachlade-Token und die Waffe kann e
 #index[Rüstungen]
 #index("Ausstattung", "Rüstungen")
 
-Als Rüstung wird alles verstanden das ein Modell vor Schaden schützt, egal ob es von dem Modell als Kleidung getragen wird, als natürlicher Schutzpanzer einfach zu ihm gehört oder wie Panzerplatten an einem Fahrzeug ein fester Bestandteil davon sind.
+Als Rüstung wird alles verstanden, das ein Modell vor Schaden schützt, egal ob es von dem Modell als Kleidung getragen wird, als natürlicher Schutzpanzer einfach zu ihm gehört oder wie Panzerplatten an einem Fahrzeug ein fester Bestandteil davon sind.
 
 Rüstungen verfügen über ein #uni.lnk("Rüstungsprofil").
 
@@ -1177,7 +1176,7 @@ Gelten dauernd und werden auf der #uni.lnk("Einheitenkarte") direkt in das Profi
 === Temporär
 
 Temporäre Profilmodifikatoren sind auf der #uni.lnk("Einheitenkarte") nicht im Profil mit eingerechnet.
-Sie kommen nur zur Anwendung wenn die Ausstattung aktiv verwendet wird.
+Sie kommen nur zur Anwendung, wenn die Ausstattung aktiv verwendet wird.
 
 = Spielablauf
 <Spielablauf>
@@ -1197,7 +1196,7 @@ Das Spiel ist in mehrere Phasen unterteilt die nacheinander abgehandelt werden.
 <Spielfeldaufbau>
 #index[Spielfeldaufbau]
 
-Beide Spieler bauen gemeinsam das Spielfeld mit #uni.lnk("Geländestücke", alt: "Geländestücken") auf bis sie damit einverstanden sind.
+Beide Spieler bauen gemeinsam das Spielfeld mit #uni.lnk("Geländestücke", alt: "Geländestücken") auf, bis sie damit einverstanden sind.
 
 Die Fläche des Spielfeldes muss exakt 36" x 36" betragen.
 
@@ -1264,7 +1263,7 @@ Sollte auch sie identisch sein entscheidet der Zufall wer gewinnt.
 
 Die gerade aufgedeckten Aktivierungskarten werden nun beiseite gelegt.
 
-Dies passiert solange, bis ein Spieler keine Aktivierungskarten mehr hat. Der andere Spieler aktiviert nun etwaige weitere Modelle in beliebiger Reihenfolge.
+Dies passiert so lange, bis ein Spieler keine Aktivierungskarten mehr hat. Der andere Spieler aktiviert nun etwaige weitere Modelle in beliebiger Reihenfolge.
 
 === Initiativephasen
 <Initiativephasen>
@@ -1286,7 +1285,7 @@ Zum Beginn der Initiativephase eines Modells müssen folgende Punkte beachtet we
 #index("Runden", "Ende")
 
 Wenn einer der Spieler aufgeben möchte wäre nun der Zeitpunkt dafür.
-Das Spiel endet dann automatisch sofort und der Spieler, welcher aufgegeben hat, verliert.
+Das Spiel endet dann automatisch sofort, und der Spieler, der aufgegeben hat, verliert.
 
 Ansonsten werden für jeden Spieler die Siegesbedingungen seiner Mission überprüft und das Spiel gegebenenfalls beendet.
 
@@ -1311,7 +1310,7 @@ Drehungen sind keine Aktion und Modelle dürfen daher jederzeit gedreht werden.
 == Bewegungsart
 <Bewegungsart>
 
-Jedes Modell hat eine Bewegungsart welche vorgibt, wie es sich grundsätzlich bewegen kann.
+Jedes Modell hat eine Bewegungsart, die vorgibt, wie es sich grundsätzlich bewegen kann.
 
 #uni.table_h(
   columns: (auto, 1fr),
@@ -1358,7 +1357,7 @@ Jedes Modell hat eine Bewegungsart welche vorgibt, wie es sich grundsätzlich be
 
     Ignoriert #uni.lnk("Passierbarkeit") von #uni.lnk("Geländestücke", alt: "Geländestücken").
 
-    Im Nahkampf wird das Modell als eine Stufe Größer behandelt. Siehe #uni.lnk("Größenprofil") und #uni.lnk("Größenunterschiede").
+    Im Nahkampf wird das Modell als eine Stufe größer behandelt. Siehe #uni.lnk("Größenprofil") und #uni.lnk("Größenunterschiede").
   ],
 
   image("Grafiken/Bewegung/stationär.svg", alt: "Stationär"),
@@ -1394,7 +1393,7 @@ Bewegung wird an der Vorderkante der Base in Bewegungsrichtung gemessen.
 #index[Springen]
 #index("Bewegung", "Springen")
 
-Zwischenräume zwischen #uni.lnk("Geländestücke", alt: "Geländestücken") welche kleiner oder gleich der #uni.lnk("Geschwindigkeit") eines Modells sind können von diesem ignoriert werden, es überspringt sie automatisch.
+Zwischenräume zwischen #uni.lnk("Geländestücke", alt: "Geländestücken"), die kleiner oder gleich der #uni.lnk("Geschwindigkeit") eines Modells sind, können von diesem ignoriert und automatisch übersprungen werden.
 
 Bei größeren Distanzen bis maximal der doppelten Geschwindigkeit muss das Modell einen #uni.lnk("Bewegungstest") ablegen.
 Wenn er misslingt #uni.lnk("Herunterfallen", alt: "fällt") das Modell den Zwischenraum herunter.
@@ -1427,7 +1426,7 @@ Die vertikale Distanz wird dafür doppelt berechnet.
 Wenn sich ein Modell über eine Kante hinaus bewegt kann es sich fallenlassen anstatt herunterzuklettern.
 
 Bei einer Fallhöhe bis zur Höhe seines #uni.lnk("Größenprofil", alt: "Größenprofils") kann es dies einfach so machen.
-Bei grösserer Fallhöhe muss es zunächst einen erfolgreichen EH-Test ablegen um sich herunterfallen zu lassen.
+Bei größerer Fallhöhe muss es zunächst einen erfolgreichen EH-Test ablegen, um sich herunterfallen zu lassen.
 
 Die durch Herunterfallen zurückgelegte Distanz kostet keine AP.
 
@@ -1450,14 +1449,14 @@ Der Schaden muss der folgenden Tabelle entnommen werden.
   table.header([*Fallhöhe*], [*Schaden*]),
 
   [
-    *bis einschliesslich*
+    *bis einschließlich*
     #linebreak()
     Größenprofil
   ],
   [kein Schaden],
 
   [
-    *bis einschliesslich doppeltem*
+    *bis einschließlich doppeltem*
     #linebreak()
     Größenprofil
   ],
@@ -1508,7 +1507,7 @@ Um darzustellen, dass ein Modell liegt, wird es auf den Bauch gelegt.
 <Gelände>
 #index[Gelände]
 
-Alles was sich auf dem Spielfeld befindet, und kein Modell eines Spielers ist, wird als #uni.lnk("Geländestücke", alt: "Geländestück") oder #uni.lnk("Objekte", alt: "Objekt") bezeichnet.
+Alles, was sich auf dem Spielfeld befindet und kein Modell eines Spielers ist, wird als #uni.lnk("Geländestücke", alt: "Geländestück") oder #uni.lnk("Objekte", alt: "Objekt") bezeichnet.
 
 Grundsätzlich kann gesagt werden: je mehr Gelände umso besser.
 
@@ -1516,13 +1515,13 @@ Grundsätzlich kann gesagt werden: je mehr Gelände umso besser.
 <Geländestücke>
 #index[Geländestücke]
 
-Geländestücke sind räumlich begrenzte Abschnitte auf dem Spielfeld welche unter Umständen Sonderregeln unterliegen.
+Geländestücke sind räumlich begrenzte Abschnitte auf dem Spielfeld, welche unter Umständen Sonderregeln unterliegen.
 
 So brauchen bspw. keine einzelnen Bäume (die umkippen könnten) als Wald aufgestellt werden.
 Stattdessen wird eine Fläche als Wald deklariert und die dazugehörigen Regeln gelten dort automatisch.
 
 Das ist unabhängig davon, ob ein Modell sich in oder auf einem Geländestück befindet.
-Befindet sich ein Modell darüber (weil es bspw. fliegt) ist es nicht davon betroffen.
+Befindet sich ein Modell darüber (weil es bspw. fliegt), ist es nicht davon betroffen.
 
 Geländestücke gehören in der Regel einem #uni.lnk("Geländetypen") an.
 
@@ -1532,7 +1531,7 @@ Geländestücke gehören in der Regel einem #uni.lnk("Geländetypen") an.
 
 Sie beinhalten Informationen zu #uni.lnk("Deckung"), #uni.lnk("Passierbarkeit"), #uni.lnk("Sichtweite") und eventuellen weiteren Sonderregeln.
 
-Geländetypen sollten für ein Universum passend erweitert oder abgeändert werden um ein dem Universum entsprechendes Spielfeld zu schaffen.
+Geländetypen sollten für ein Universum passend erweitert oder abgeändert werden, um ein dem Universum entsprechendes Spielfeld zu schaffen.
 
 Siehe #uni.lnk("Anhang-Geländetypen", alt: "Anhang: Geländetypen") für eine Übersicht allgemein nutzbarer Geländetypen.
 
@@ -1542,7 +1541,7 @@ Siehe #uni.lnk("Anhang-Geländetypen", alt: "Anhang: Geländetypen") für eine �
 
 Deckung kommt nur im Fernkampf bei #uni.lnk("Deckung-des-Ziels", alt: "FK-Würfen") und #uni.lnk("Verletzungs-und-Rüstungswurf", alt: "Rüstungswürfen") zur Anwendung.
 
-Ein Geländestück bietet Deckung wenn das Ziel sich darin befindet, oder es sich zwischen dem Schützen und seinem Ziel befindet und das #uni.lnk("Größenprofil") des Ziels mindestens zur Hälfte verdeckt.
+Ein Geländestück bietet Deckung, wenn das Ziel sich darin befindet oder es sich zwischen dem Schützen und seinem Ziel befindet und das #uni.lnk("Größenprofil") des Ziels mindestens zur Hälfte verdeckt.
 
 Es wird dabei zwischen 3 verschiedenen Stufen von Deckungen unterschieden:
 
@@ -1607,7 +1606,7 @@ Passierbarkeit von Gelände wird in 3 verschiedene Arten unterschieden.
   [
     Jede Bewegungsaktion die in, aus oder durch diese Geländestück führt wird halbiert (aufgerundet).
 
-    Auf Wunsch kann ein Bewegungstest abgelegt werden. Wenn er gelingt wird die Bewegung nicht halbiert, wenn er misslingt bleibt das Modell an seinem Platz, fällt, und gilt als #uni.lnk("Liegende Modelle", alt: "liegend").
+    Auf Wunsch kann ein Bewegungstest abgelegt werden. Wenn er gelingt, wird die Bewegung nicht halbiert, wenn er misslingt, bleibt das Modell an seinem Platz, fällt und gilt als #uni.lnk("Liegende Modelle", alt: "liegend").
   ],
 
   [*Unpassierbar*],
@@ -1629,7 +1628,7 @@ Dies kommt zur Anwendung, wenn eine Sichtlinie von außerhalb eines Geländestü
 Umgebungsbedingungen sollen die Umgebung darstellen in der das Gefecht stattfindet, ohne unter Anderem die Anzahl an Geländestücken unnötig zu erhöhen.
 
 So könnte natürlich das gesamte Spielfeld mit viel Wald zugestellt werden.
-Dies benötigt einerseits viele Geländestücke und erschwert andererseits das Spielgeschehen da permanent geschaut werden muss, ob sich ein Modell in einem Geländetyp befindet.
+Dies benötigt einerseits viele Geländestücke und erschwert andererseits das Spielgeschehen, da permanent geschaut werden muss, ob sich ein Modell in einem Geländetyp befindet.
 
 Um dies zu umgehen kann einfach das gesamte Spielfeld als ein spezifischer Geländetyp deklariert werden.
 Er gilt dann für das gesamte Spielfeld.
@@ -1638,7 +1637,7 @@ Er gilt dann für das gesamte Spielfeld.
 <Objekte>
 #index[Objekte]
 
-Unter ihnen versteht man alle Gegenstände auf dem Spielfeld, die von einem Modell benutzt werden können, und deren Benutzung eine Wirkung nach sich zieht.
+Unter ihnen versteht man alle Gegenstände auf dem Spielfeld, die von einem Modell benutzt werden können und deren Benutzung eine Wirkung nach sich zieht.
 Sie können alleine stehen oder sind Bestandteil eines #uni.lnk("Geländestücke", alt: "Geländestücks").
 
 Was genau ein Objekt konkret ausmacht wird durch gesunden Menschenverstand, Szenario, Universum oder nach Einigung der Spieler festgelegt.
@@ -1660,11 +1659,11 @@ Siehe #uni.lnk("Anhang-Objekte", alt: "Anhang: Objekte") für eine Übersicht al
 <Objekte-AP-Kosten>
 #index("Objekte", "AP-Kosten")
 
-Wenn ein Objekt AP-Kosten hat, muss die Aktion _Objekt verwenden_ ausgeführt werden um sie zu benutzen. Ansonsten ist keine Aktion für die Anwendung notwendig.
+Wenn ein Objekt AP-Kosten hat, muss die Aktion _Objekt verwenden_ ausgeführt werden, um sie zu benutzen. Ansonsten ist keine Aktion für die Anwendung notwendig.
 
 === Voraussetzungen von Objekten
 
-Die Benutzung von Objekten kann gewissen Voraussetzungen unterliegen die erfüllt sein müssen, bevor die Wirkung des Objekts in Kraft tritt.
+Die Benutzung von Objekten kann gewissen Voraussetzungen unterliegen, die erfüllt sein müssen, bevor die Wirkung des Objekts in Kraft tritt.
 
 Die folgenden Voraussetzungen sind möglich, auch in Kombination.
 
@@ -1673,8 +1672,8 @@ Die folgenden Voraussetzungen sind möglich, auch in Kombination.
 Das Modell muss eine bestimmte Eigenschaft oder Mindeststufe darin besitzen.
 
 #uni.example([
-  - _Hacking III_ um ein Terminal der Stufe III zu hacken.
-  - _Schlossknacken_ um Schlösser zu knacken.
+  - _Hacking III_, um ein Terminal der Stufe III zu hacken.
+  - _Schlossknacken_, um Schlösser zu knacken.
 ])
 
 ==== Schwierigkeit
@@ -1682,8 +1681,8 @@ Das Modell muss eine bestimmte Eigenschaft oder Mindeststufe darin besitzen.
 #uni.lnk("Attributswurf") mit optionalem Modifikator notwendig.
 
 #uni.example([
-  - KO-Test um die Winde eines Falltors zu drehen.
-  - WN-2-Test um ein elektronisches Schloss kurz zu schließen.
+  - KO-Test, um die Winde eines Falltors zu drehen.
+  - WN-2-Test, um ein elektronisches Schloss kurz zu schließen.
 ])
 
 ==== Komplex
@@ -1704,7 +1703,7 @@ Verschiedene Spielmechaniken erzeugen Schaden.
 Dies kann ein Modell sein das ein anderes Modell im #uni.lnk("Fernkampf") oder #uni.lnk("Nahkampf") angreift oder auch Effekte die im Spiel auftreten.
 
 Schaden wird in erster Linie mit #uni.lnk("Rüstungen", alt: "Rüstung") abgewehrt.
-Es kann aber auch #uni.lnk("Ausrüstung") geben welche dabei hilft.
+Es kann aber auch #uni.lnk("Ausrüstung") geben, die dabei hilft.
 
 == Schadensprofil
 <Schadensprofil>
@@ -1759,7 +1758,7 @@ Rüstungsprofile werden immer mit ihrem Schutz, der Schadensreduktion und eventu
 Ein Schadens- oder Rüstungsprofil kann über Effekte verfügen.
 
 Beim Verletzungswurf und Rüstungswurf werden alle zutreffenden Effekte des Schadensprofils und Rüstungsprofils angewendet.
-Ein im Rüstungsprofil enthaltener Effekt neutralisiert dabei einen eventuell im Schadensprofil vorkommenden Effekt, so dass dieser nicht zur Anwendung kommt.
+Ein im Rüstungsprofil enthaltener Effekt neutralisiert dabei einen eventuell im Schadensprofil vorkommenden Effekt, sodass dieser nicht zur Anwendung kommt.
 
 #uni.example([
   Ein Modell wird mit einer Pistole mit dem Effekt „Explosiv“ beschossen.
@@ -2029,7 +2028,7 @@ Würde dies ein weiteres mal passieren erleidet es stattdessen 1 #uni.lnk("Schoc
 #index[Panik]
 #index("Zustände", "Panik")
 
-Um zu testen ob ein Modell in Panik verfällt muss es einen Paniktest in Form eines EH-Tests absolvieren.
+Um zu testen, ob ein Modell in Panik verfällt, muss es einen Paniktest in Form eines EH-Tests absolvieren.
 Wenn dieser misslingt verfällt das Modell in Panik und bekommt einen Panik-Token.
 
 #align(
@@ -2041,7 +2040,7 @@ Wenn dieser misslingt verfällt das Modell in Panik und bekommt einen Panik-Toke
 
 Modelle in Panik können keine Reaktionen durchführen.
 
-Während jeder Aktivierung benutzen sie alle ihre AP um sich in Richtung der am nächsten gelegenen Spielfeldkante zu bewegen und das Spielfeld zu verlassen.
+Während jeder Aktivierung benutzen sie alle ihre AP, um sich in Richtung der am nächsten gelegenen Spielfeldkante zu bewegen und das Spielfeld zu verlassen.
 
 Sie ignorieren Gefahren, nutzen aber das Gelände entsprechend ihrer #uni.lnk("Bewegungsart") vernünftig aus.
 Das heißt, sie springen in ihrer Panik nicht sinnlos von Gebäuden etc.
@@ -2091,7 +2090,7 @@ Wenn es über keine AP mehr verfügt erhält es stattdessen 1 Schock-Token:
 
 Wenn ein Modell zum Beginn einer Runde über Schock-Token verfügt, verliert es für jeden Token 1 AP und der Token wird entfernt.
 
-Sollten noch Schock-Token übrig sein und das Modell verfügt über keine AP mehr, verbleiben die übrigen Token bis zur nächsten Runde um dann abgezogen zu werden.
+Sollten noch Schock-Token übrig sein und das Modell verfügt über keine AP mehr, verbleiben die übrigen Token bis zur nächsten Runde, um dann abgezogen zu werden.
 
 == Vergiftung
 <Vergiftung>
@@ -2105,7 +2104,7 @@ Modelle mit Gift-Token zählen als _vergiftet_:
   uni.display_token(uni.token.gift),
 )
 
-Zum Beginn ihrer Initiativephase entfernen sie 1 Gift-Token, und erleiden automatischen Schaden mit dem #uni.lnk("Schadensprofil") der Waffe, welche die Vergiftung verursacht hat.
+Zum Beginn ihrer Initiativephase entfernen sie 1 Gift-Token und erleiden automatischen Schaden mit dem #uni.lnk("Schadensprofil") der Waffe, die die Vergiftung verursacht hat.
 
 = Fernkampf
 <Fernkampf>
@@ -2115,9 +2114,9 @@ Unter Fernkampf wird jeglicher Kampf mit einer #uni.lnk("Waffen", alt: "Waffe") 
 
 == Durchführung
 
-Um einen Fernkampf durchzuführen muss zunächst geprüft werden, ob eine #uni.lnk("Sichtlinie") zum gewählten Ziel existiert.
+Um einen Fernkampf durchzuführen, muss zunächst geprüft werden, ob eine #uni.lnk("Sichtlinie") zum gewählten Ziel existiert.
 
-Danach muss eine konkrete Waffe ausgewählt werden um mit ihrem #uni.lnk("Reichweite", alt: "Reichweitenband") den FK-Modifikator zu bestimmen bzw. ob das Ziel überhaupt in Reichweite ist.
+Danach muss eine konkrete Waffe ausgewählt werden, um mit ihrem #uni.lnk("Reichweite", alt: "Reichweitenband") den FK-Modifikator zu bestimmen bzw. ob das Ziel überhaupt in Reichweite ist.
 
 Gegebenenfalls kommen weitere #uni.lnk("Fernkampf-Modifikatoren", alt: "Modifikatoren") zur Anwendung.
 
@@ -2145,7 +2144,7 @@ Im Fernkampf dürfen nur Waffen mit einem #uni.lnk("Reichweite", alt: "Reichweit
 
 Damit ein Ziel im Fernkampf angegriffen werden kann muss eine #uni.lnk("Sichtlinie") zu ihm gezogen werden können.
 
-Sollte sich im #uni.lnk("Gefahrenbereich") keine #uni.lnk("Unmittelbare Bedrohung", alt: "unmittelbare Bedrohung") befinden (welche bekämpft werden müsste), kann das Ziel frei gewählt werden.
+Sollte sich im #uni.lnk("Gefahrenbereich") keine #uni.lnk("Unmittelbare Bedrohung", alt: "unmittelbare Bedrohung") befinden (die bekämpft werden müsste), kann das Ziel frei gewählt werden.
 
 == Reichweite
 <Reichweite>
@@ -2169,7 +2168,7 @@ Auf der #uni.lnk("Einheitenkarte") wird sie unter dem folgendem Symbol ausgewies
 )
 
 #uni.example([
-  Eine Pistole hat eine Reichweite von 8/3 (=3 Reichweitenbänder), und kommt somit auf eine maximale Reichweite von 24".
+  Eine Pistole hat eine Reichweite von 8/3 (=3 Reichweitenbänder) und kommt somit auf eine maximale Reichweite von 24".
   Der FK-Wurf für ein Ziel in 6" Entfernung erhält keinen Malus, bei 17" würde sich ein Malus von -2 ergeben da sich das Ziel im 3. Reichweitenband befindet.
 ])
 
@@ -2192,7 +2191,7 @@ Modelle die sich im #uni.lnk("Nahkampf") befinden dürfen mit Fernkampf angegrif
 
 Ob das Modell oder eines seiner Nahkampfgegner getroffen wird entscheidet der Zufall wobei die Wahrscheinlichkeit für jedes Modell identisch ist.
 
-Hierdurch können auch Modelle getroffen werden zu denen keine #uni.lnk("Sichtlinie") gezogen werden kann.
+Hierdurch können auch Modelle getroffen werden, zu denen keine #uni.lnk("Sichtlinie") gezogen werden kann.
 
 #uni.example([
   Ein gegnerisches Modell wird beschossen und es hat 2 Nahkampfgegner.
@@ -2267,7 +2266,7 @@ Liegende Schützen erhalten #modifikatoren.fernkampf.liegender_schütze auf den 
 <Schnelle-Bewegungen-des-Ziels>
 #index("Fernkampf", "Schnelle Bewegungen des Ziels")
 
-Auf Ziele, welche sich in #uni.lnk("Schnelle Bewegungen", alt: "schneller Bewegung") befinden, gibt es einen Malus von #modifikatoren.fernkampf.schnelle_bewegung auf den FK-Wurf.
+Auf Ziele, die sich in #uni.lnk("Schnelle Bewegungen", alt: "schneller Bewegung") befinden, gibt es einen Malus von #modifikatoren.fernkampf.schnelle_bewegung auf den FK-Wurf.
 
 == Indirekter Fernkampf
 <Indirekter-Fernkampf>
@@ -2291,7 +2290,7 @@ Weitere Mali durch Deckung kommen nicht zur Geltung.
 
 Die Rüstungswürfe dadurch getroffener Modelle werden immer so behandelt, als ob sie sich in massiver Deckung befinden.
 
-Waffen, welche für indirekten Fernkampf eingesetzt werden können, besitzen das folgende Symbol.
+Waffen, die für indirekten Fernkampf eingesetzt werden können, besitzen das folgende Symbol.
 
 #align(
   center,
@@ -2363,7 +2362,7 @@ Der Einschlagpsunkt ist nun dort, wo diese Linie das erste Modell oder #uni.lnk(
 
 === Getroffene Modelle
 
-Wenn die Fläche die Base eines Modells vollständig bedeckt, oder die Fläche sich vollständig innerhalb der Base befindet, wird das entsprechende Modell getroffen.
+Wenn die Fläche die Base eines Modells vollständig bedeckt oder die Fläche sich vollständig innerhalb der Base befindet, wird das entsprechende Modell getroffen.
 Ist nur eine teilweise Überlappung vorhanden wird der Schaden halbiert (aufgerundet).
 
 Wenn das getroffene Modell Deckung berührt, kommt diese für den #uni.lnk("Verletzungs-und-Rüstungswurf", alt: "Verteidigungswurf") voll zur Geltung.
@@ -2425,9 +2424,9 @@ Der Gewinner muss eine der Auswirkungen auswählen.
 #index[Zurückstoßen]
 #index("Nahkampf", "Zurückstoßen")
 
-Modelle können nur dann zurückgestoßen werden wenn ihr #uni.lnk("Größenprofil") gleich oder kleiner des stoßenden Modells ist.
+Modelle können nur dann zurückgestoßen werden, wenn ihr #uni.lnk("Größenprofil") gleich oder kleiner des stoßenden Modells ist.
 
-Ein Modell zurück zu stoßen bedeutet, mit ihm eine #uni.lnk("Aktionen/Normale-Bewegung", alt: "normale Bewegung") durchzuführen welche vom Spieler des Nahkampfgegners kontrolliert wird.
+Ein Modell zurückzustoßen bedeutet, mit ihm eine #uni.lnk("Aktionen/Normale-Bewegung", alt: "normale Bewegung") durchzuführen, die vom Spieler des Nahkampfgegners kontrolliert wird.
 Diese Bewegung kostet keine AP.
 
 Dabei kommen die folgenden Ausnahmen zur Anwendung:
@@ -2465,12 +2464,12 @@ Wenn der Verteidiger über #uni.lnk("Trefferzonen") verfügt muss die getroffene
 #index("Nahkampf", "Bonus für den Angreifer")
 
 Wenn der Angreifer den Angriff durch eine #uni.lnk("Aktionen/Angriffsbewegung", alt: "Angriffsbewegung") einleitet, erhält er einen Bonus von #modifikatoren.nahkampf.angriffsbewegung auf seinen NK-Wurf.
-Dies gilt nur wenn der Verteidiger sich nicht in Verteidigung befindet.
+Dies gilt nur, wenn der Verteidiger sich nicht in Verteidigung befindet.
 
 === Multiple Gegner
 #index("Nahkampf", "Multiple Gegner")
 
-Für jedes befreundete Modell welches die Base des gegnerischen Modells berührt, gibt es einen Bonus von #modifikatoren.nahkampf.multiple_gegner auf den eigenen NK-Wurf.
+Für jedes befreundete Modell, das die Base des gegnerischen Modells berührt, gibt es einen Bonus von #modifikatoren.nahkampf.multiple_gegner auf den eigenen NK-Wurf.
 
 === Tarnung
 #index("Nahkampf", "Tarnung")
@@ -2538,7 +2537,7 @@ Die Waffenklasse ist abhängig von der Größe des Modells.
 #index[Tarnung]
 
 Tarnung wird in passive und aktive Tarnung unterschieden.
-Weiterhin verfügt sie immer über eine Stufe um die Effektivität der Tarnung auszudrücken.
+Weiterhin verfügt sie immer über eine Stufe, um die Effektivität der Tarnung auszudrücken.
 
 Sie wird am Modell mit dem Tarnungs-Token dargestellt:
 
@@ -2556,7 +2555,7 @@ Sie wird am Modell mit dem Tarnungs-Token dargestellt:
   table.header([*Typ*], [*Voraussetzung*]),
 
   [passiv],
-  [Die Tarnung kann nur aktiviert werden, wenn sich das Modell in Basekontakt mit einem #uni.lnk("Geländestücke", alt: "Geländestück") (welches mindestens über die gleichen Ausmaße wie das #uni.lnk("Größenprofil") des Modell verfügt) befindet.],
+  [Die Tarnung kann nur aktiviert werden, wenn sich das Modell in Basekontakt mit einem #uni.lnk("Geländestücke", alt: "Geländestück") (welches mindestens über die gleichen Ausmaße wie das #uni.lnk("Größenprofil") des Modells verfügt) befindet.],
 
   [aktiv],
   [Aktiv getarnte Modelle können ihre Tarnung überall aktivieren, losgelöst davon, ob sie sich an einem #uni.lnk("Geländestücke", alt: "Geländestück") befinden oder nicht.],
@@ -2612,7 +2611,7 @@ Sofern alle Voraussetzungen erfüllt sind, wird ihre Tarnung danach automatisch 
 #index[Kräfte]
 
 In Universalis wird alles was andernorts normalerweise als PSI, Magie, Thaumaturgie, usw. bezeichnet wird _Kräfte_ genannt.
-Sie sind in sogenannten _Disziplinen_ organisiert welche die ungefähre Art der dazugehörigen Kräfte vorgeben.
+Sie sind in sogenannten _Disziplinen_ organisiert, welche die ungefähre Art der dazugehörigen Kräfte vorgeben.
 
 Jede Spielmechanik die über #uni.lnk("Eigenschaften") hinaus geht sollte als Kraft dargestellt werden.
 
@@ -2672,7 +2671,7 @@ Sie wird in "Sternen" angegeben.
 <Kraft-AP-Kosten>
 #index("Kräfte", "AP-Kosten")
 
-Dies sind die benötigten AP um die Kraft zu fokussieren.
+Dies sind die benötigten AP, um die Kraft zu fokussieren.
 
 === Attribut
 <Kraft-Attribut>
@@ -2797,7 +2796,7 @@ Kräfte entfalten ihre Wirkung entweder sofort oder bleiben permanent im Spiel.
     Die Kraft verbleibt permanent im Spiel.
     Ihre Karte wird währenddessen offen auf den Spieltisch gelegt.
 
-    Jede permanent im Spiel bleibende Kraft muss aktiv beendet werden bevor sie erneut fokussiert werden kann.
+    Jede permanent im Spiel bleibende Kraft muss aktiv beendet werden, bevor sie erneut fokussiert werden kann.
 
     Manche Kräfte können sich auch selber beenden.
     In diesem Fall haben sie eine Bedingung die angibt, wann sie automatisch beendet werden.
@@ -2834,9 +2833,9 @@ Die Summe der Stufen aller ausgewählten Kräfte darf dabei nicht höher als sei
 <Kraft-blockieren>
 #index("Kräfte", "Blockieren")
 
-Nur Modelle die einer Disziplin angehören können auch Kräfte blockieren.
+Nur Modelle, die einer Disziplin angehören, können auch Kräfte blockieren.
 
-Um zu versuchen eine Kraft zu blockieren muss sich entweder das gegnerische Modell, welches die Kraft ausgespielt hat, oder die Kraft selbst im #uni.lnk("Wahrnehmungsbereich") befinden.
+Um zu versuchen, eine Kraft zu blockieren, muss sich entweder das gegnerische Modell, das die Kraft ausgespielt hat, oder die Kraft selbst im #uni.lnk("Wahrnehmungsbereich") befinden.
 
 Das Modell muss einen #uni.lnk("Attributswurf") gegen das bei der Kraft angegebene Attribut mit dessen Schwierigkeit ablegen.
 Bei Erfolg wird die Kraft blockiert.
