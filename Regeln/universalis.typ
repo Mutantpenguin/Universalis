@@ -97,48 +97,48 @@
 #let token = (
   brennen: (
     source: "brennen.svg",
-    alt: "Brennen",
+    name: "Brennen",
   ),
   feuerbereitschaft: (
     source: "feuerbereitschaft.svg",
-    alt: "Feuerbereitschaft",
+    name: "Feuerbereitschaft",
   ),
   panik: (
     source: "panik.svg",
-    alt: "Panik",
+    name: "Panik",
   ),
   gift: (
     source: "gift.svg",
-    alt: "Gift",
+    name: "Gift",
   ),
   nachladen: (
     source: "nachladen.svg",
-    alt: "Nachladen",
+    name: "Nachladen",
   ),
   schnell: (
     source: "schnell.svg",
-    alt: "Schnell",
+    name: "Schnell",
   ),
   schock: (
     source: "schock.svg",
-    alt: "Schock",
+    name: "Schock",
   ),
   tarnung: (
     source: "tarnung.svg",
-    alt: "Tarnung",
+    name: "Tarnung",
   ),
   verteidigung: (
     source: "verteidigung.svg",
-    alt: "Verteidigung",
+    name: "Verteidigung",
   ),
 )
 
-#let display_token(token, alt: "") = {
+#let display_token(token) = {
   block(
     radius: 0.3em,
     stroke: luma(64) + 1pt,
     clip: true,
-    image("Grafiken/Token/" + token.source, alt: token.alt),
+    image("Grafiken/Token/" + token.source, alt: token.name),
   )
 }
 
