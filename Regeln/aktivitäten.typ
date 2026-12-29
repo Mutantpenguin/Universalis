@@ -107,11 +107,7 @@
           Das Modell wählt eine seiner Fernkampfwaffen und befindet sich damit maximal bis zum Beginn seiner nächsten Initiativephase in Feuerbereitschaft.
           Es verliert sie dann automatisch.
 
-          Sie wird am Modell mit dem Feuerbereitschafts-Token dargestellt:
-          #align(
-            center,
-            uni.display_token(uni.token.feuerbereitschaft),
-          )
+          Lege #uni.display_token_inline(uni.token.feuerbereitschaft, as_link: false) an das Modell.
 
           Falls das Modell das Ziel einer erfolgreichen Aktion oder Reaktion eines gegnerischen Modells wird, muss es einen EH-Test ablegen.
           Misslingt dieser, verliert es die Feuerbereitschaft.
@@ -196,11 +192,7 @@
           Das Modell befindet sich maximal bis zum Beginn seiner nächsten Initiativephase in Verteidigung.
           Es verliert sie dann automatisch.
 
-          Sie wird am Modell mit dem Verteidigungs-Token dargestellt:
-          #align(
-            center,
-            uni.display_token(uni.token.verteidigung),
-          )
+          Lege #uni.display_token_inline(uni.token.verteidigung, as_link: false) an das Modell.
 
           Wenn es in einen Nahkampf verwickelt wird, bekommt der Angreifer keinen eventuellen #uni.lnk("Bonus für den Angreifer", alt: "Bonus") für eine #uni.lnk("Aktionen/Angriffsbewegung", alt: "Angriffsbewegung").
           Das Modell verliert danach automatisch seine Verteidigung.
@@ -254,7 +246,7 @@
         name: [Nachladen],
         points: [WK],
         content: [
-          Der Nachlade-Token wird vom Modell entfernt.
+          Ein #uni.display_token_inline(uni.token.nachladen) wird vom Modell entfernt.
           Die dafür nötigen AP-Kosten entsprechen der WK der Waffe, für die der Token gilt.
         ],
         condition: [

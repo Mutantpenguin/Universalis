@@ -39,7 +39,7 @@
   context {
     if query(label).len() > 0 {
       let display_name = if alt.len() > 0 { alt } else { label_name }
-      link(label)[#display_name]
+      underline(link(label)[#display_name])
       " ("
       ref(label, form: "page")
       ")"
@@ -98,38 +98,47 @@
   brennen: (
     source: "brennen.svg",
     name: "Brennen",
+    label_name: "Brennen",
   ),
   feuerbereitschaft: (
     source: "feuerbereitschaft.svg",
     name: "Feuerbereitschaft",
+    label_name: "Aktionen/Feuerbereitschaft",
   ),
   panik: (
     source: "panik.svg",
     name: "Panik",
+    label_name: "Panik",
   ),
-  gift: (
+  vergiftet: (
     source: "gift.svg",
-    name: "Gift",
+    name: "Vergiftet",
+    label_name: "Vergiftet",
   ),
   nachladen: (
     source: "nachladen.svg",
     name: "Nachladen",
+    label_name: "Nachladen",
   ),
   schnell: (
     source: "schnell.svg",
     name: "Schnell",
+    label_name: "Schnelle Bewegungen",
   ),
   schock: (
     source: "schock.svg",
     name: "Schock",
+    label_name: "Schock",
   ),
-  tarnung: (
+  getarnt: (
     source: "tarnung.svg",
-    name: "Tarnung",
+    name: "Getarnt",
+    label_name: "Tarnung",
   ),
   verteidigung: (
     source: "verteidigung.svg",
     name: "Verteidigung",
+    label_name: "Aktionen/Verteidigung",
   ),
 )
 
@@ -140,6 +149,41 @@
     clip: true,
     image("Grafiken/Token/" + token.source, alt: token.name),
   )
+}
+
+#let _display_token_inline(token) = {
+  box(
+    height: 1.55em,
+    radius: 0.3em,
+    stroke: luma(64) + 1pt,
+    clip: true,
+    [
+      #box(
+        baseline: 26%,
+        image("Grafiken/Token/" + token.source, alt: token.name),
+      )
+      #text(size: 0.86em, weight: "semibold", fill: luma(64))[#token.name]
+      #h(3pt)
+    ],
+  )
+}
+
+#let display_token_inline(token, as_link: true, with_page: true) = {
+  if as_link {
+    let label = label(token.label_name.replace(" ", "-"))
+
+    link(label)[
+      #_display_token_inline(token)
+    ]
+
+    if with_page {
+      " ("
+      ref(label, form: "page")
+      ")"
+    }
+  } else {
+    _display_token_inline(token)
+  }
 }
 
 #let _activity(icon, type, name, points, content, condition) = {
@@ -263,8 +307,6 @@
     justify: true,
     linebreaks: "optimized",
   )
-
-  #show link: underline
 
   #set heading(numbering: "1.1")
 
