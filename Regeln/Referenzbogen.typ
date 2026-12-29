@@ -117,13 +117,17 @@
 
     + Die AP jedes Modells werden wieder aufgefüllt.
       Bis zu 3 nicht verbrauchte AP aus der Vorrunde werden addiert.
-    + Modelle mit Schock-Token verlieren automatisch pro Token 1 AP.
+    + Vorhandene #uni.display_token_inline(uni.token.schock, as_link: false) werden nach den zugehörigen Regeln abgehandelt.
 
     #sheet_heading([Initiativephase])
 
-    + Token für schnelle Bewegung, Verteidigung oder Feuerbereitschaft werden entfernt.
-    + Vergiftung kommt zur Anwendung.
-    + Brennen kommt zur Anwendung.
+    + Diese Token werden vom Modell entfernt:
+      - #uni.display_token_inline(uni.token.schnell, as_link: false)
+      - #uni.display_token_inline(uni.token.verteidigung, as_link: false)
+      - #uni.display_token_inline(uni.token.feuerbereitschaft, as_link: false)
+    + Die Effekte dieser Token werden angewendet:
+      - #uni.display_token_inline(uni.token.vergiftet, as_link: false)
+      - #uni.display_token_inline(uni.token.brennen, as_link: false)
   ],
 )
 

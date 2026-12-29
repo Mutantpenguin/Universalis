@@ -135,45 +135,20 @@
 
 + #block(
     breakable: false,
-    [
-      Verschiedene Token um Zustände darzustellen.
-      Sie werden in ihren entsprechenden Abschnitten im Verlauf der Regeln erläutert.
+  )[
+    Verschiedene Token um Zustände darzustellen.
+    Sie werden in ihren entsprechenden Abschnitten im Verlauf der Regeln erläutert.
 
-      #uni.table_h(
-        columns: (30%, 70%),
-        align: (center + horizon, left + horizon),
-
-        table.header([*Symbol*], [*Bedeutung*]),
-
-        uni.display_token(uni.token.brennen),
-        uni.lnk("Brennen"),
-
-        uni.display_token(uni.token.feuerbereitschaft),
-        uni.lnk("Aktionen/Feuerbereitschaft", alt: "Feuerbereitschaft"),
-
-        uni.display_token(uni.token.panik),
-        uni.lnk("Panik"),
-
-        uni.display_token(uni.token.gift),
-        uni.lnk("Vergiftung", alt: "Gift"),
-
-        uni.display_token(uni.token.nachladen),
-        uni.lnk("Nachladen"),
-
-        uni.display_token(uni.token.schnell),
-        uni.lnk("Schnelle Bewegungen", alt: "Schnelle Bewegung"),
-
-        uni.display_token(uni.token.schock),
-        uni.lnk("Schock"),
-
-        uni.display_token(uni.token.tarnung),
-        uni.lnk("Tarnung"),
-
-        uni.display_token(uni.token.verteidigung),
-        uni.lnk("Aktionen/Verteidigung", alt: "Verteidigung"),
-      )
-    ],
-  )
+    - #uni.display_token_inline(uni.token.brennen)
+    - #uni.display_token_inline(uni.token.feuerbereitschaft)
+    - #uni.display_token_inline(uni.token.panik)
+    - #uni.display_token_inline(uni.token.vergiftet)
+    - #uni.display_token_inline(uni.token.nachladen)
+    - #uni.display_token_inline(uni.token.schnell)
+    - #uni.display_token_inline(uni.token.schock)
+    - #uni.display_token_inline(uni.token.getarnt)
+    - #uni.display_token_inline(uni.token.verteidigung)
+  ]
 
 == Universum
 <Universum>
@@ -566,6 +541,30 @@ Die Entfernungen zwischen Modellen werden von den Rändern der Bases gemessen.
   caption: "Entfernung zwischen 2 Modellen",
 )
 
+== Token
+<Token>
+#index[Token]
+
+Token zeigen an, welche Zustände oder Effekte ein Modell betreffen.
+Sie werden neben das zugehörige Modell gelegt und bei jeder Bewegung des Modells mitbewegt.
+Sie werden erst entfernt, sobald die entsprechende Regel dies vorgibt.
+
+Im Regelbuch werden Token mit Symbol und Bezeichnung dargestellt.
+Die physischen Token bestehen dagegen nur aus dem jeweiligen Symbol; die Bezeichnung ist nicht aufgedruckt.
+
+#uni.example()[
+  #uni.table_h(
+    columns: (50%, 50%),
+    align: (center + horizon, center + horizon),
+
+    table.header([*In den Regeln*], [*Marker*]),
+
+    uni.display_token_inline(uni.token.schnell, as_link: false),
+
+    uni.display_token(uni.token.schnell),
+  )
+]
+
 = Modelle
 <Modelle>
 
@@ -949,9 +948,9 @@ Sie müssen aber, wenn möglich, aktiv werden, um gegen eine unmittelbare Bedroh
 == Schock
 #index("Begleiter", "Schock")
 
-#uni.lnk("Schock", alt: "Schocks") funktionieren grundsätzlich wie bei allen anderen Modellen.
+#uni.lnk("Schock") funktioniert grundsätzlich wie bei allen anderen Modellen.
 
-Die einzige Besonderheit besteht darin, dass der Operator zum Beginn einer Runde seine eigenen AP ausgeben kann, um eventuelle Schock-Token von seinen ihm zugeordneten Begleitern zu entfernen.
+Die einzige Besonderheit besteht darin, dass der Operator zum Beginn einer Runde seine eigenen AP ausgeben kann, um eventuelle #uni.display_token_inline(uni.token.schock) von seinen ihm zugeordneten Begleitern zu entfernen.
 
 == Eliminierung
 #index("Begleiter", "Eliminierung")
@@ -1101,12 +1100,7 @@ Waffen die nachladen müssen besitzen das folgende Symbol.
   image("Grafiken/Waffe/nachladen.svg", alt: "Nachladen"),
 )
 
-Nach jedem Einsatz bekommt der Träger einen Nachlade-Token, und die Waffe kann erst wieder verwendet werden, wenn für sie die Aktion #uni.lnk("Aktionen/Nachladen", alt: "Nachladen") durchgeführt wurde:
-
-#align(
-  center,
-  uni.display_token(uni.token.nachladen),
-)
+Nach dem Einsatz bekommt der Träger #uni.display_token_inline(uni.token.nachladen, as_link: false), und die Waffe kann erst wieder verwendet werden, wenn für sie die Aktion #uni.lnk("Aktionen/Nachladen", alt: "Nachladen") durchgeführt wurde:
 
 == Rüstungen
 <Rüstungen>
@@ -1186,8 +1180,8 @@ Das Spiel ist in mehrere Phasen unterteilt die nacheinander abgehandelt werden.
 
 + Spielfeldaufbau
 + Missionsauswahl
-+ Vorbereiten-der-Gruppe
-+ Aufstellen-der-Modelle
++ Vorbereiten der Gruppe
++ Aufstellen der Modelle
 + Runden
   - Initiativephasen
   - Rundenende
@@ -1243,12 +1237,12 @@ Die Runde ist erst dann beendet, wenn jedes Modell seine Initiativephase durchge
 <Rundenbeginn>
 #index("Runden", "Beginn")
 
-Zum Beginn einer Runde müssen folgende Punkte beachtet werden:
+Zum Beginn einer *Runde* müssen folgende Punkte beachtet werden:
 
 + Die AP jedes Modells werden wieder aufgefüllt.
   Bis zu 3 nicht verbrauchte AP aus der Vorrunde werden addiert.
-  Siehe auch Rundenende.
-+ Modelle mit #uni.lnk("Schock", alt: "Schock-Token") verlieren automatisch pro Token 1 AP.
+  Siehe auch #uni.lnk("Rundenende").
++ Vorhandene #uni.display_token_inline(uni.token.schock) werden nach den zugehörigen Regeln abgehandelt.
 
 === Aktivierungsreihenfolge
 <Aktivierungsreihenfolge>
@@ -1274,11 +1268,15 @@ Eine Initiativephase ist der Zeitpunkt, an dem ein Modell mit seinen AP Aktionen
 
 Zusätzlich können andere Modelle, egal ob sie bereits ihre Initiativephase hatten oder nicht, unter bestimmten Voraussetzungen Reaktionen durchführen.
 
-Zum Beginn der Initiativephase eines Modells müssen folgende Punkte beachtet werden:
+Zum Beginn der *Initiativephase* eines Modells müssen folgende Punkte beachtet werden:
 
-+ Token für #uni.lnk("Schnelle Bewegungen", alt: "schnelle Bewegung"), #uni.lnk("Aktionen/Verteidigung", alt: "Verteidigung") oder #uni.lnk("Aktionen/Feuerbereitschaft", alt: "Feuerbereitschaft") werden entfernt.
-+ #uni.lnk("Vergiftung") kommt zur Anwendung.
-+ #uni.lnk("Brennen") kommt zur Anwendung.
++ Diese Token werden vom Modell entfernt:
+  - #uni.display_token_inline(uni.token.schnell)
+  - #uni.display_token_inline(uni.token.verteidigung)
+  - #uni.display_token_inline(uni.token.feuerbereitschaft)
++ Die Effekte dieser Token werden angewendet:
+  - #uni.display_token_inline(uni.token.vergiftet)
+  - #uni.display_token_inline(uni.token.brennen)
 
 === Rundenende
 <Rundenende>
@@ -1482,12 +1480,7 @@ Der Schaden muss der folgenden Tabelle entnommen werden.
 Wenn sich ein Modell innerhalb seiner Initiativephase mehr als 10" bewegt, gilt es als in schneller Bewegung.
 Dabei wird die tatsächlich zurückgelegte Distanz gemessen.
 
-Sie wird am Modell mit dem Schnell-Token dargestellt:
-
-#align(
-  center,
-  uni.display_token(uni.token.schnell),
-)
+Lege #uni.display_token_inline(uni.token.schnell, as_link: false) an das Modell.
 
 Zum Beginn der nächsten Initiativephase eines Modells wird der Token wieder entfernt.
 
@@ -1779,7 +1772,7 @@ Ein im Rüstungsprofil enthaltener Effekt neutralisiert dabei einen eventuell im
     [
       *Brand*
 
-      Wenn das Modell überlebt erhält es einen Brand-Token. Siehe #uni.lnk("Brennen").
+      Wenn das Modell überlebt erhält es #uni.display_token_inline(uni.token.brennen).
     ],
 
     image("Grafiken/Effekt/erschütterung.svg", alt: "Erschütterung"),
@@ -1800,7 +1793,7 @@ Ein im Rüstungsprofil enthaltener Effekt neutralisiert dabei einen eventuell im
     [
       *Giftig*
 
-      Wenn das Modell überlebt erhält es zusätzlich Gift-Token in Höhe der halben Differenz (aufgerundet) beim Verletzungs- und Rüstungswurf. Siehe #uni.lnk("Vergiftung").
+      Wenn das Modell überlebt erhält es zusätzlich #uni.display_token_inline(uni.token.vergiftet) in Höhe der halben Differenz (aufgerundet) beim Verletzungs- und Rüstungswurf.
     ],
 
     image("Grafiken/Effekt/panzerbrechend.svg", alt: "Panzerbrechend"),
@@ -1963,12 +1956,7 @@ Modelle können sich durch verschiedene Spielmechaniken in einem Zustand befinde
 #index[Brennen]
 #index("Zustände", "Brennen")
 
-Modelle mit einem Brand-Token gelten als _brennend_:
-
-#align(
-  center,
-  uni.display_token(uni.token.brennen),
-)
+Modelle mit einem #uni.display_token_inline(uni.token.brennen, as_link: false) gelten als _brennend_.
 
 Sie können keine #uni.lnk("Aktionen und Reaktionen") ausführen.
 
@@ -1984,10 +1972,10 @@ Zum Beginn jeder ihrer Initiativephasen testen sie mit 1W12 auf der folgenden Ta
   [Das Modell erleidet einen automatischen Treffer mit dem #uni.lnk("Schadensprofil") der Waffe, die das Modell in Brand gesetzt hat. Falls es ihn überlebt bewegt es sich mit seiner vollen Bewegung W6 mal in eine zufällige Richtung und gibt dafür ganz normal AP aus.],
 
   [9-11],
-  [Der Brand-Token wird vom Modell entfernt und es erleidet 1 #uni.lnk("Schock").],
+  [#uni.display_token_inline(uni.token.brennen, as_link: false) wird vom Modell entfernt und es erleidet 1 #uni.lnk("Schock").],
 
   [12+],
-  [Der Brand-Token wird entfernt.],
+  [#uni.display_token_inline(uni.token.brennen, as_link: false) wird entfernt.],
 )
 
 === Hilfe durch befreundete Modelle
@@ -2029,12 +2017,9 @@ Würde dies ein weiteres mal passieren erleidet es stattdessen 1 #uni.lnk("Schoc
 #index("Zustände", "Panik")
 
 Um zu testen, ob ein Modell in Panik verfällt, muss es einen Paniktest in Form eines EH-Tests absolvieren.
-Wenn dieser misslingt verfällt das Modell in Panik und bekommt einen Panik-Token.
+Wenn dieser misslingt verfällt das Modell in Panik.
 
-#align(
-  center,
-  uni.display_token(uni.token.panik),
-)
+Lege #uni.display_token_inline(uni.token.panik, as_link: false) an das Modell.
 
 === Auswirkungen von Panik
 
@@ -2046,7 +2031,7 @@ Sie ignorieren Gefahren, nutzen aber das Gelände entsprechend ihrer #uni.lnk("B
 Das heißt, sie springen in ihrer Panik nicht sinnlos von Gebäuden etc.
 
 Am Ende ihrer Initiativephase kann für sie ein erneuter Paniktest durchgeführt werden.
-Wenn er gelingt, wird der Panik-Token entfernt.
+Wenn er gelingt, wird #uni.display_token_inline(uni.token.panik, as_link: false) entfernt.
 
 === Modifikatoren
 
@@ -2081,30 +2066,20 @@ Modelle in Panik werden hierbei ignoriert.
 #index("Zustände", "Schock")
 
 Wenn ein Modell einen Schock erleidet verliert es sofort 1 AP.
-Wenn es über keine AP mehr verfügt erhält es stattdessen 1 Schock-Token:
+Wenn es über keine AP mehr verfügt erhält es stattdessen einen #uni.display_token_inline(uni.token.schock, as_link: false).
 
-#align(
-  center,
-  uni.display_token(uni.token.schock),
-)
+Wenn ein Modell zum Beginn einer Runde über #uni.display_token_inline(uni.token.schock, as_link: false) verfügt, verliert es für jeden Token 1 AP und der Token wird entfernt.
 
-Wenn ein Modell zum Beginn einer Runde über Schock-Token verfügt, verliert es für jeden Token 1 AP und der Token wird entfernt.
+Sollten noch #uni.display_token_inline(uni.token.schock, as_link: false)  übrig sein und das Modell verfügt über keine AP mehr, verbleiben die übrigen Token bis zur nächsten Runde, um dann abgezogen zu werden.
 
-Sollten noch Schock-Token übrig sein und das Modell verfügt über keine AP mehr, verbleiben die übrigen Token bis zur nächsten Runde, um dann abgezogen zu werden.
+== Vergiftet
+<Vergiftet>
+#index[Vergiftet]
+#index("Zustände", "Vergiftet")
 
-== Vergiftung
-<Vergiftung>
-#index[Vergiftung]
-#index("Zustände", "Vergiftung")
+Modelle mit #uni.display_token_inline(uni.token.vergiftet, as_link: false)  zählen als _vergiftet_.
 
-Modelle mit Gift-Token zählen als _vergiftet_:
-
-#align(
-  center,
-  uni.display_token(uni.token.gift),
-)
-
-Zum Beginn ihrer Initiativephase entfernen sie 1 Gift-Token und erleiden automatischen Schaden mit dem #uni.lnk("Schadensprofil") der Waffe, die die Vergiftung verursacht hat.
+Zum Beginn ihrer Initiativephase entfernen sie 1 #uni.display_token_inline(uni.token.vergiftet, as_link: false)  und erleiden automatischen Schaden mit dem #uni.lnk("Schadensprofil") der Waffe, die die Vergiftung verursacht hat.
 
 = Fernkampf
 <Fernkampf>
@@ -2539,13 +2514,6 @@ Die Waffenklasse ist abhängig von der Größe des Modells.
 Tarnung wird in passive und aktive Tarnung unterschieden.
 Weiterhin verfügt sie immer über eine Stufe, um die Effektivität der Tarnung auszudrücken.
 
-Sie wird am Modell mit dem Tarnungs-Token dargestellt:
-
-#align(
-  center,
-  uni.display_token(uni.token.tarnung),
-)
-
 == Voraussetzungen
 
 #uni.table_h(
@@ -2562,6 +2530,8 @@ Sie wird am Modell mit dem Tarnungs-Token dargestellt:
 )
 
 Sofern alle Voraussetzungen erfüllt sind beginnen getarnte Modelle das Spiel automatisch als getarnt.
+
+Lege #uni.display_token_inline(uni.token.getarnt, as_link: false) an das Modell.
 
 == Vorteile
 <Vorteile-Tarnung>
