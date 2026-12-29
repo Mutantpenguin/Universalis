@@ -1180,8 +1180,8 @@ Das Spiel ist in mehrere Phasen unterteilt die nacheinander abgehandelt werden.
 
 + Spielfeldaufbau
 + Missionsauswahl
-+ Vorbereiten-der-Gruppe
-+ Aufstellen-der-Modelle
++ Vorbereiten der Gruppe
++ Aufstellen der Modelle
 + Runden
   - Initiativephasen
   - Rundenende
