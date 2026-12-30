@@ -373,6 +373,16 @@
     block(emph(smallcaps(it.body)))
   }
 
+  #show outline.entry.where(level: 1): it => {
+    set block(above: 2em, below: 1.5em, sticky: true)
+    set text(weight: "bold")
+    upper(it)
+  }
+
+  #show outline.entry.where(level: 2): it => {
+    smallcaps(it)
+  }
+
   #doc
 ]
 
