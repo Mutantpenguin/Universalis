@@ -2379,13 +2379,15 @@ Der Gewinner muss eine der Auswirkungen auswählen.
 
   "Angreifer",
   [
-    - einen #uni.lnk("Verletzungs-und-Rüstungswurf", alt: "Treffer") mit der zuvor ausgewählten Nahkampfwaffe landen
-    - das verteidigende Modell #uni.lnk("Zurückstoßen", alt: "zurückstoßen")
-    - eine #uni.lnk("Disziplinen und Kräfte", alt: "Kraft") mit der #uni.lnk("Kraft-Reichweite", alt: "Reichweite") _Kontakt_ fokussieren
+    - Einen #uni.lnk("Verletzungs-und-Rüstungswurf", alt: "Treffer") mit der zuvor ausgewählten Nahkampfwaffe landen.
+    - Den Platz mit dem verteidigenden Modell #uni.lnk("Platztausch", alt: "tauschen").
+    - Das verteidigende Modell #uni.lnk("Zurückstoßen", alt: "zurückstoßen").
+    - Eine #uni.lnk("Disziplinen und Kräfte", alt: "Kraft") mit der #uni.lnk("Kraft-Reichweite", alt: "Reichweite") _Kontakt_ fokussieren.
   ],
 
   "Verteidiger",
   [
+    - Den Platz mit dem angreifendem Modell #uni.lnk("Platztausch", alt: "tauschen").
     - Das angreifende Modell #uni.lnk("Zurückstoßen", alt: "zurückstoßen").
     - Nichts tun.
   ],
@@ -2394,12 +2396,18 @@ Der Gewinner muss eine der Auswirkungen auswählen.
   "Nichts passiert.",
 )
 
+== Platztausch
+<Platztausch>
+#index[Platztausch]
+
+Mit gegnerischen Modellen kann der Platz nur dann getauscht werden, wenn ihr #uni.lnk("Größenprofil") gleich oder kleiner ist.
+
 == Zurückstoßen
 <Zurückstoßen>
 #index[Zurückstoßen]
 #index("Nahkampf", "Zurückstoßen")
 
-Modelle können nur dann zurückgestoßen werden, wenn ihr #uni.lnk("Größenprofil") gleich oder kleiner des stoßenden Modells ist.
+Modelle können nur dann zurückgestoßen werden, wenn ihr #uni.lnk("Größenprofil") gleich oder kleiner ist.
 
 Ein Modell zurückzustoßen bedeutet, mit ihm eine #uni.lnk("Aktionen/Normale-Bewegung", alt: "normale Bewegung") durchzuführen, die vom Spieler des Nahkampfgegners kontrolliert wird.
 Diese Bewegung kostet keine AP.
